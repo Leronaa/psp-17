@@ -1,0 +1,415 @@
+{
+  "name": "Pro Evolution Soccer 6 (Europe) (EnFrDeEsIt)",
+  "system": "psp",
+  "file": "pro-evolution-soccer-6-europe-enfrdeesit.zip",
+  "size": 849035219,
+  "md5": "1a142db84cfbc139d7698399899f655f",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "b8eb77e2be8914cb3b493bc37344b704"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "e4a8628525375197e2509aa223e17c1f"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "f84da06b4d58058269d733e97b94d79c"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "56c66795fa5b6aff2ba7a5aa9d32aecb"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part004",
+      "size": 10485760,
+      "md5": "32b82fa93ec4d598e7c4e791017a5bc3"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part005",
+      "size": 10485760,
+      "md5": "c683feeda2b4e256dc43c447254e6fff"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part006",
+      "size": 10485760,
+      "md5": "8a7f3fc05fe6bf99ca227fc8025ee75d"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part007",
+      "size": 10485760,
+      "md5": "6ff2b8dc16140e1af41d9d3206bc8845"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part008",
+      "size": 10485760,
+      "md5": "5f0aadfaecabf48da8f27a8f74c2c08d"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part009",
+      "size": 10485760,
+      "md5": "16e6e06d3b74e68b5043a37e51f98806"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part010",
+      "size": 10485760,
+      "md5": "5189932e5179592ea1a091b245bf0610"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part011",
+      "size": 10485760,
+      "md5": "d2b2399f95afa6a1a7623250d57d1e33"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part012",
+      "size": 10485760,
+      "md5": "d410008e962bb239c19482671d7c98a5"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part013",
+      "size": 10485760,
+      "md5": "3e29dad3e06dfcce740ccad8137bb78d"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part014",
+      "size": 10485760,
+      "md5": "dbccd560cd27aa5e1130b4c0a48719e3"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part015",
+      "size": 10485760,
+      "md5": "5b2e97b192310c5d1b3672c64695c80f"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part016",
+      "size": 10485760,
+      "md5": "57e773169c2ac9a3c36fe6d802b6012a"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part017",
+      "size": 10485760,
+      "md5": "ebc393f267db74f94d8c45ffb901eedf"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part018",
+      "size": 10485760,
+      "md5": "a1e693f15c5fe9782d76fc3f93a71c67"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part019",
+      "size": 10485760,
+      "md5": "e3c20294603d04bd5a85d2235767c6b8"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part020",
+      "size": 10485760,
+      "md5": "2fc7520b435b2f5948c00bd17d967466"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part021",
+      "size": 10485760,
+      "md5": "0f83e5f71aa9d518813a2ecaafa8076f"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part022",
+      "size": 10485760,
+      "md5": "a79a4ad0c85b7c014426224fcf5fbcb0"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part023",
+      "size": 10485760,
+      "md5": "5d6d4670871540499c3c8431166e17cf"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part024",
+      "size": 10485760,
+      "md5": "901939f74a35f20c890f4f01060f8827"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part025",
+      "size": 10485760,
+      "md5": "129d7eb21652eba98c8e506052112838"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part026",
+      "size": 10485760,
+      "md5": "a285bd34ebb85c2582c1e739a8b70602"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part027",
+      "size": 10485760,
+      "md5": "d94dbe4d51381b30e81d12101a7e6c38"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part028",
+      "size": 10485760,
+      "md5": "d1a98a0fe07b00fb682703975305ca1f"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part029",
+      "size": 10485760,
+      "md5": "6a3ecac86f58b2f23e5c91283495d730"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part030",
+      "size": 10485760,
+      "md5": "0ca9a271499a86c09a32c160d89b7ce6"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part031",
+      "size": 10485760,
+      "md5": "5afa75c03ea8bad2558ecf3817f9c1ac"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part032",
+      "size": 10485760,
+      "md5": "617dd70eba6f0a6a4b7271ed28a03066"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part033",
+      "size": 10485760,
+      "md5": "778c51438d0a2ba7e125b1fce6a38787"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part034",
+      "size": 10485760,
+      "md5": "2988fc9eb30de0b7b845c0af43c125df"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part035",
+      "size": 10485760,
+      "md5": "6b4750cef2ba9ffaad0c809a693b920b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part036",
+      "size": 10485760,
+      "md5": "a8c67e75de2edfb50d78bb051bb40cf5"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part037",
+      "size": 10485760,
+      "md5": "f4e5d873b6b0043e86ede6b7bb955ce1"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part038",
+      "size": 10485760,
+      "md5": "e34b511a6784c4922d8aef4b29418da3"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part039",
+      "size": 10485760,
+      "md5": "a4453fbf174c69f8ab929a2f60e5c607"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part040",
+      "size": 10485760,
+      "md5": "8474fe919dc40b9197c845e0b4dd19fd"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part041",
+      "size": 10485760,
+      "md5": "7e8abff8a3cf33c18821bc2f8b36ebd1"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part042",
+      "size": 10485760,
+      "md5": "ccee5bc81fa82be523028b1df76a50cc"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part043",
+      "size": 10485760,
+      "md5": "683f6ed7d25656e9b84d07e100428d8a"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part044",
+      "size": 10485760,
+      "md5": "7b1e78dc91c293ed236bc0b6ab6e1278"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part045",
+      "size": 10485760,
+      "md5": "00e22387bf1e42398f7038ea3ae117e2"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part046",
+      "size": 10485760,
+      "md5": "4a46aa1f36732571cd665c86c0702c17"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part047",
+      "size": 10485760,
+      "md5": "e0b5bf01aadb953375f78ea2a61b832b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part048",
+      "size": 10485760,
+      "md5": "1f4ce673df16ae34216954106e4b9644"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part049",
+      "size": 10485760,
+      "md5": "4ef445fe5cc40f4b444c2f546d52232b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part050",
+      "size": 10485760,
+      "md5": "c6840d17c5435835950cf3a048e45423"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part051",
+      "size": 10485760,
+      "md5": "533b94bd6633028e57603ca703349b23"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part052",
+      "size": 10485760,
+      "md5": "38e7fc55bf9bb4ce3d888128e281f08b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part053",
+      "size": 10485760,
+      "md5": "34d11a6a13fc7ab6941944f52e6b621b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part054",
+      "size": 10485760,
+      "md5": "63fa309f0300b87b54988fe1ba874848"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part055",
+      "size": 10485760,
+      "md5": "16d4b1852b67e2e12ba14a7f4af88310"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part056",
+      "size": 10485760,
+      "md5": "0533e4dada82a05c5ff1299c9bf4672d"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part057",
+      "size": 10485760,
+      "md5": "6288d144293a408ec07bcd27eb24dd44"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part058",
+      "size": 10485760,
+      "md5": "87a0776aff68daaa3db70b746c2df8e4"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part059",
+      "size": 10485760,
+      "md5": "4cfd1636fdadf3b9aa2f5e172c550e45"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part060",
+      "size": 10485760,
+      "md5": "1854224a799565ea697e62d5a7f6743b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part061",
+      "size": 10485760,
+      "md5": "a41ac1570e62b4903167bd23d390dacd"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part062",
+      "size": 10485760,
+      "md5": "10d617aa93dc415c5f2ddb6a3dfa4567"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part063",
+      "size": 10485760,
+      "md5": "ce5093866f4f817fe55ba8b29d41e38a"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part064",
+      "size": 10485760,
+      "md5": "3ab672ce67a972d6163b9711a35e8f63"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part065",
+      "size": 10485760,
+      "md5": "6fc0565add1fe7bbe3dda06a5f41489a"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part066",
+      "size": 10485760,
+      "md5": "f4d051044f48362fdc04dc7dd37047b0"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part067",
+      "size": 10485760,
+      "md5": "21eef43c375a94f6554f3aeb7265ce6c"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part068",
+      "size": 10485760,
+      "md5": "200e340bde900dc4e7534724f7fb464c"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part069",
+      "size": 10485760,
+      "md5": "89e1ce60d050d18296417a503eb265f9"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part070",
+      "size": 10485760,
+      "md5": "dc54e5dcc6ed0d5473b2fcc8cfe7eb82"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part071",
+      "size": 10485760,
+      "md5": "0d1812252873cb6fc428d4e074733017"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part072",
+      "size": 10485760,
+      "md5": "367ad3560d716976a8c2d88a8c99ec3b"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part073",
+      "size": 10485760,
+      "md5": "2f9bd89eeca01735fe60dd0a985ec861"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part074",
+      "size": 10485760,
+      "md5": "22be8a0135805c866a7a146059cc67f9"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part075",
+      "size": 10485760,
+      "md5": "37a53bb168107d8a91ded599fd1c6c34"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part076",
+      "size": 10485760,
+      "md5": "f1c67af2c1a5d594a9e3b0cc2ffd3b16"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part077",
+      "size": 10485760,
+      "md5": "c9847efb2d80262d496a6a007ad3c641"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part078",
+      "size": 10485760,
+      "md5": "e68b688b23f4a39f54149de90103efa3"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part079",
+      "size": 10485760,
+      "md5": "52913413799088335e7031dab5b25107"
+    },
+    {
+      "name": "pro-evolution-soccer-6-europe-enfrdeesit.zip.part080",
+      "size": 10174419,
+      "md5": "57c4f53b22187036b75faddf24324a7c"
+    }
+  ]
+}
